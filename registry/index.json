@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "updated": "2026-03-25T00:00:00.000Z",
+  "skills": [
+    {
+      "name": "test-driven-development",
+      "description": "TDD workflow: write failing test first, implement, refactor, verify",
+      "source": "https://github.com/anthropics/claude-code",
+      "path": "skills/test-driven-development",
+      "agents": ["claude-code", "cursor", "copilot", "codex"],
+      "tags": ["testing", "tdd", "workflow"],
+      "author": "community",
+      "version": "1.0.0"
+    },
+    {
+      "name": "systematic-debugging",
+      "description": "Structured debugging: reproduce, hypothesize, verify, fix",
+      "source": "https://github.com/anthropics/claude-code",
+      "path": "skills/systematic-debugging",
+      "agents": ["claude-code", "cursor", "copilot"],
+      "tags": ["debugging", "workflow"],
+      "author": "community",
+      "version": "1.0.0"
+    },
+    {
+      "name": "vercel-react-best-practices",
+      "description": "React and Next.js performance optimization from Vercel Engineering",
+      "source": "https://github.com/anthropics/claude-code",
+      "path": "skills/vercel-react-best-practices",
+      "agents": ["claude-code", "cursor", "copilot"],
+      "tags": ["react", "nextjs", "performance", "vercel"],
+      "author": "vercel",
+      "version": "1.0.0"
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "description": "UI/UX design intelligence: 50+ styles, 161 palettes, 57 font pairings",
+      "source": "https://github.com/anthropics/claude-code",
+      "path": "skills/ui-ux-pro-max",
+      "agents": ["claude-code", "cursor"],
+      "tags": ["ui", "ux", "design", "react", "tailwind"],
+      "author": "community",
+      "version": "1.0.0"
+    }
+  ],
+  "packs": [
+    {
+      "name": "solo-founder",
+      "description": "Everything a solo founder needs to ship fast",
+      "author": "skillkit",
+      "skills": ["test-driven-development", "systematic-debugging", "vercel-react-best-practices"],
+      "tags": ["startup", "fullstack"]
+    },
+    {
+      "name": "react-beast",
+      "description": "React/Next.js development with design and performance",
+      "author": "skillkit",
+      "skills": ["vercel-react-best-practices", "ui-ux-pro-max"],
+      "tags": ["react", "frontend", "design"]
+    }
+  ]
+}
